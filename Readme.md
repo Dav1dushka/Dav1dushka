@@ -34,7 +34,7 @@ I like networking, cybersecurity and the technical side of how software works �
 
 ### Tech I use
 
-Python · FastAPI · asyncio · SQL (PostgreSQL, SQLite) · Redis · TypeScript · React · Vite · HTML / CSS · Git · Linux · Docker Compose · GitHub Actions · pytest
+<img src="./assets/neofetch.svg" alt="neofetch: Python · FastAPI · asyncio · SQL (PostgreSQL, SQLite) · Redis · TypeScript · React · Vite · HTML / CSS · Git · Linux · Docker Compose · GitHub Actions · pytest" width="100%"/>
 
 ### Currently learning
 
