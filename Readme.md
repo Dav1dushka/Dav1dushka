@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="./assets/crimson-eye.svg" alt="crimson ASCII eye" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=E3173B&center=true&vCenter=true&width=640&lines=%3E+python+crimson_eye.py;%5BSCAN%5D+packets+%C2%B7+protocols+%C2%B7+logs;%5BALERT%5D+where+things+break+and+attacks+hide;%5BSTATUS%5D+open+to+junior+developer+roles" alt="terminal"/>
+
+</div>
+
 # QQ, I'm Davyd
 
 ### Junior Software Developer · Python Backend · React Frontend · Network Security
@@ -38,3 +46,8 @@ I'm looking for a junior developer opportunity — remote or with relocation —
 ### Links
 
 [Website](https://dav1dushka.github.io) · [LinkedIn](https://www.linkedin.com/in/davydvelychko/) · [Email](mailto:davyd.velychko.tech@gmail.com)
+
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Dav1dushka/Dav1dushka/output/github-snake-dark.svg" alt="snake eating my contributions" width="100%"/>
+</div>
