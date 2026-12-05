@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" width="900" height="405">
+<style>
+text{font-family:"JetBrains Mono","Fira Code",Consolas,"DejaVu Sans Mono",Menlo,monospace;font-size:12px;font-weight:700;white-space:pre}
+.w{fill:#f4e9e9}.p{fill:#d99aa0}.r{fill:#e3173b}.m{fill:#a5122a}.d{fill:#6e0c1a}.k{fill:#3a070e}.c{fill:#4fe3ea}
+.pk{font-size:11px;paint-order:stroke;stroke:#050203;stroke-width:4px}
+.wire{fill:none;stroke:#6e0c1a;stroke-width:1.4;stroke-dasharray:3 5;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+.ticker{animation:tick 11.2s steps(8) infinite}
+@keyframes tick{to{transform:translateY(-120px)}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.armed{animation:armed 2s ease-in-out infinite}
+@keyframes armed{50%{opacity:.3}}
+</style>
+<defs>
+<clipPath id="logclip"><rect x="0" y="298" width="900" height="77"/></clipPath>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".3"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#050203"/>
+<text x="16.0" y="18.0" class="d" textLength="518.4">// cyber · full-stack · hardware  ::  packet → firewall → app → db → cpu</text>
+<g class="armed"><text x="768.8" y="18.0" class="r" textLength="115.2">● CAPTURING eth0</text></g>
+<path d="M113.6,73.5 C181.8,73.5 181.8,61.0 250.0,61.0" class="wire"/>
+<path d="M113.6,158.5 C181.8,158.5 181.8,61.0 250.0,61.0" class="wire"/>
+<path d="M128.0,228.5 C189.0,228.5 189.0,106.0 250.0,106.0" class="wire"/>
+<path d="M408.4,61.0 C454.2,61.0 454.2,55.5 500.0,55.5" class="wire"/>
+<path d="M651.2,145.5 C675.6,145.5 675.6,145.5 700.0,145.5" class="wire"/>
+<path d="M500.0,55.5 C454.2,55.5 454.2,136.0 408.4,136.0" class="wire"/>
+<path d="M250.0,136.0 C181.8,136.0 181.8,164.5 113.6,164.5" class="wire"/>
+<path d="M250.0,61.0 L408.4,61.0" class="wire"/>
+<path d="M250.0,136.0 L408.4,136.0" class="wire"/>
+<path d="M541.6,81.0 L541.6,120.0" class="wire"/><path d="M609.6,120.0 L609.6,81.0" class="wire"/><path d="M541.6,171.0 L541.6,210.0" class="wire"/><path d="M609.6,210.0 L609.6,171.0" class="wire"/>
+<text x="20.0" y="58.0" class="m" textLength="93.6">┌───────────┐</text>
+<text x="20.0" y="73.0" class="m" textLength="7.2">│</text>
+<text x="106.4" y="73.0" class="m" textLength="7.2">│</text>
+<text x="34.4" y="73.0" class="p" textLength="43.2">HOST-A</text>
+<text x="20.0" y="88.0" class="m" textLength="7.2">│</text>
+<text x="106.4" y="88.0" class="m" textLength="7.2">│</text>
+<text x="34.4" y="88.0" class="p" textLength="64.8">10.0.0.12</text>
+<text x="20.0" y="103.0" class="m" textLength="93.6">└───────────┘</text>
+<text x="20.0" y="143.0" class="m" textLength="93.6">┌───────────┐</text>
+<text x="20.0" y="158.0" class="m" textLength="7.2">│</text>
+<text x="106.4" y="158.0" class="m" textLength="7.2">│</text>
+<text x="34.4" y="158.0" class="p" textLength="43.2">HOST-B</text>
+<text x="20.0" y="173.0" class="m" textLength="7.2">│</text>
+<text x="106.4" y="173.0" class="m" textLength="7.2">│</text>
+<text x="34.4" y="173.0" class="p" textLength="64.8">10.0.0.31</text>
+<text x="20.0" y="188.0" class="m" textLength="93.6">└───────────┘</text>
+<text x="20.0" y="213.0" class="r" textLength="108.0">┌─────────────┐</text>
+<text x="20.0" y="228.0" class="r" textLength="7.2">│</text>
+<text x="120.8" y="228.0" class="r" textLength="7.2">│</text>
+<text x="34.4" y="228.0" class="r" textLength="57.6">ATTACKER</text>
+<text x="20.0" y="243.0" class="r" textLength="7.2">│</text>
+<text x="120.8" y="243.0" class="r" textLength="7.2">│</text>
+<text x="34.4" y="243.0" class="r" textLength="79.2">185.220.x.x</text>
+<text x="20.0" y="258.0" class="r" textLength="108.0">└─────────────┘</text>
+<text x="250.0" y="50.0" class="r" textLength="158.4">┌─ FIREWALL ─────────┐</text>
+<text x="250.0" y="65.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="65.0" class="r" textLength="7.2">│</text>
+<text x="250.0" y="80.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="80.0" class="r" textLength="7.2">│</text>
+<text x="264.4" y="80.0" class="p" textLength="129.6"> rule 01 ALLOW 443</text>
+<text x="250.0" y="95.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="95.0" class="r" textLength="7.2">│</text>
+<text x="264.4" y="95.0" class="p" textLength="122.4"> rule 04 ALLOW 53</text>
+<text x="250.0" y="110.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="110.0" class="r" textLength="7.2">│</text>
+<text x="264.4" y="110.0" class="p" textLength="122.4"> rule 07 DROP  22</text>
+<text x="250.0" y="125.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="125.0" class="r" textLength="7.2">│</text>
+<text x="264.4" y="125.0" class="p" textLength="115.2"> rule 12 DROP  *</text>
+<text x="250.0" y="140.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="140.0" class="r" textLength="7.2">│</text>
+<text x="250.0" y="155.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="155.0" class="r" textLength="7.2">│</text>
+<text x="250.0" y="170.0" class="r" textLength="7.2">│</text>
+<text x="401.2" y="170.0" class="r" textLength="7.2">│</text>
+<text x="264.4" y="170.0" class="p" textLength="64.8">  ● ARMED</text>
+<text x="250.0" y="185.0" class="r" textLength="158.4">└────────────────────┘</text>
+<text x="500.0" y="40.0" class="m" textLength="151.2">┌─ FRONTEND ────────┐</text>
+<text x="500.0" y="55.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="55.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="55.0" class="p" textLength="86.4">React · Vite</text>
+<text x="500.0" y="70.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="70.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="70.0" class="p" textLength="108.0">dashboard :5173</text>
+<text x="500.0" y="85.0" class="m" textLength="151.2">└───────────────────┘</text>
+<text x="500.0" y="130.0" class="m" textLength="151.2">┌─ BACKEND ─────────┐</text>
+<text x="500.0" y="145.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="145.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="145.0" class="p" textLength="108.0">FastAPI · async</text>
+<text x="500.0" y="160.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="160.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="160.0" class="p" textLength="79.2">/api/alerts</text>
+<text x="500.0" y="175.0" class="m" textLength="151.2">└───────────────────┘</text>
+<text x="500.0" y="220.0" class="m" textLength="151.2">┌─ DATA ────────────┐</text>
+<text x="500.0" y="235.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="235.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="235.0" class="p" textLength="72.0">PostgreSQL</text>
+<text x="500.0" y="250.0" class="m" textLength="7.2">│</text>
+<text x="644.0" y="250.0" class="m" textLength="7.2">│</text>
+<text x="514.4" y="250.0" class="p" textLength="79.2">Redis cache</text>
+<text x="500.0" y="265.0" class="m" textLength="151.2">└───────────────────┘</text>
+<text x="700.0" y="88.0" class="m" textLength="172.8">┌─ CPU ────────────────┐</text>
+<text x="700.0" y="103.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="103.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="103.0" class="p" textLength="108.0">x86_64 · 8C/16T</text>
+<text x="700.0" y="118.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="118.0" class="m" textLength="7.2">│</text>
+<text x="700.0" y="133.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="133.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="133.0" class="p" textLength="14.4">C0</text>
+<text x="700.0" y="148.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="148.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="148.0" class="p" textLength="14.4">C1</text>
+<text x="700.0" y="163.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="163.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="163.0" class="p" textLength="14.4">C2</text>
+<text x="700.0" y="178.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="178.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="178.0" class="p" textLength="14.4">C3</text>
+<text x="700.0" y="193.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="193.0" class="m" textLength="7.2">│</text>
+<text x="700.0" y="208.0" class="m" textLength="7.2">│</text>
+<text x="865.6" y="208.0" class="m" textLength="7.2">│</text>
+<text x="714.4" y="208.0" class="p" textLength="64.8">temp 61°C</text>
+<text x="700.0" y="223.0" class="m" textLength="172.8">└──────────────────────┘</text>
+<text x="728.8" y="72.0" class="d" textLength="122.4">╥ ╥ ╥ ╥ ╥ ╥ ╥ ╥ ╥</text>
+<text x="728.8" y="235.0" class="d" textLength="122.4">╨ ╨ ╨ ╨ ╨ ╨ ╨ ╨ ╨</text>
+<rect x="743.2" y="124.0" width="110" height="8" fill="#1a0507"/>
+<rect x="743.2" y="124.0" width="40" height="8" fill="#e3173b"><animate attributeName="width" values="72;86;74;72;80;90;39;72" dur="3.0s" repeatCount="indefinite"/></rect>
+<rect x="743.2" y="139.0" width="110" height="8" fill="#1a0507"/>
+<rect x="743.2" y="139.0" width="40" height="8" fill="#a5122a"><animate attributeName="width" values="38;80;75;95;93;38;27;38" dur="3.7s" repeatCount="indefinite"/></rect>
+<rect x="743.2" y="154.0" width="110" height="8" fill="#1a0507"/>
+<rect x="743.2" y="154.0" width="40" height="8" fill="#e3173b"><animate attributeName="width" values="72;53;33;26;83;103;96;72" dur="4.4s" repeatCount="indefinite"/></rect>
+<rect x="743.2" y="169.0" width="110" height="8" fill="#1a0507"/>
+<rect x="743.2" y="169.0" width="40" height="8" fill="#a5122a"><animate attributeName="width" values="20;91;65;72;98;109;93;20" dur="5.1s" repeatCount="indefinite"/></rect>
+<text x="186.0" y="128.0" class="r" style="font-size:11px" opacity="0">✕ DROP<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.83;0.85;0.97;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">/<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-33 27;-33 27" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="p" opacity="0">#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-68 30;-68 30" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="p" opacity="0">#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-23 -14;-23 -14" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="m" opacity="0">\<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-39 11;-39 11" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="m" opacity="0">#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-30 -3;-30 -3" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">;<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-10 40;-10 40" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="m" opacity="0">*<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-51 -22;-51 -22" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text>
+<rect x="250.0" y="40.0" width="158.4" height="141.0" fill="none" stroke="#e3173b" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.83;0.85;0.95;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="186.0" y="128.0" class="r" style="font-size:11px" opacity="0">✕ DROP<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.83;0.85;0.97;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="m" opacity="0">#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-66 21;-66 21" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">%<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-19 -9;-19 -9" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">#<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-57 34;-57 34" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="m" opacity="0">$<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-47 17;-47 17" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="p" opacity="0">%<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-36 -24;-36 -24" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">*<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-50 -15;-50 -15" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<text x="246.0" y="110.0" class="r" opacity="0">;<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.83;0.85;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-25 -31;-25 -31" keyTimes="0;0.84;0.99;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text>
+<rect x="250.0" y="40.0" width="158.4" height="141.0" fill="none" stroke="#e3173b" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.83;0.85;0.95;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></rect>
+<g><text class="w pk" text-anchor="middle" dy="4">[SYN]</text><animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M113.6,73.5 C181.8,73.5 181.8,61.0 250.0,61.0 L250.0,61.0 L408.4,61.0 L408.4,61.0 C454.2,61.0 454.2,55.5 500.0,55.5"/></g>
+<g><text class="p pk" text-anchor="middle" dy="4">[TLS]</text><animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M113.6,73.5 C181.8,73.5 181.8,61.0 250.0,61.0 L250.0,61.0 L408.4,61.0 L408.4,61.0 C454.2,61.0 454.2,55.5 500.0,55.5"/></g>
+<g><text class="p pk" text-anchor="middle" dy="4">{wss}</text><animateMotion dur="6s" begin="-1.5s" repeatCount="indefinite" path="M113.6,158.5 C181.8,158.5 181.8,61.0 250.0,61.0 L250.0,61.0 L408.4,61.0 L408.4,61.0 C454.2,61.0 454.2,55.5 500.0,55.5"/></g>
+<g><text class="c pk" text-anchor="middle" dy="4">[200 OK]</text><animateMotion dur="6s" begin="-0.8s" repeatCount="indefinite" path="M500.0,55.5 C454.2,55.5 454.2,136.0 408.4,136.0 L408.4,136.0 L250.0,136.0 L250.0,136.0 C181.8,136.0 181.8,164.5 113.6,164.5"/></g>
+<g><text class="p pk" text-anchor="middle" dy="4">[HTML]</text><animateMotion dur="6s" begin="-3.8s" repeatCount="indefinite" path="M500.0,55.5 C454.2,55.5 454.2,136.0 408.4,136.0 L408.4,136.0 L250.0,136.0 L250.0,136.0 C181.8,136.0 181.8,164.5 113.6,164.5"/></g>
+<g><text class="w pk" text-anchor="middle" dy="4">GET /api</text><animateMotion dur="2s" begin="0s" repeatCount="indefinite" path="M541.6,81.0 L541.6,120.0"/></g>
+<g><text class="c pk" text-anchor="middle" dy="4">{json}</text><animateMotion dur="2s" begin="-1s" repeatCount="indefinite" path="M609.6,120.0 L609.6,81.0"/></g>
+<g><text class="w pk" text-anchor="middle" dy="4">SELECT</text><animateMotion dur="2s" begin="-0.5s" repeatCount="indefinite" path="M541.6,171.0 L541.6,210.0"/></g>
+<g><text class="p pk" text-anchor="middle" dy="4">rows[12]</text><animateMotion dur="2s" begin="-1.5s" repeatCount="indefinite" path="M609.6,210.0 L609.6,171.0"/></g>
+<g><text class="d pk" text-anchor="middle" dy="4">syscall</text><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M651.2,145.5 C675.6,145.5 675.6,145.5 700.0,145.5"/></g>
+<g><text class="r pk" text-anchor="middle" dy="4">[SYN:22]<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.82;0.84;1" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></text><animateMotion dur="3.0s" begin="0.0s" repeatCount="indefinite" path="M128.0,228.5 C189.0,228.5 189.0,106.0 250.0,106.0" keyPoints="0;1;1" keyTimes="0;0.83;1" calcMode="linear"/></g>
+<g><text class="r pk" text-anchor="middle" dy="4">{TXT 9f..}<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.82;0.84;1" dur="3.0s" begin="-1.5s" repeatCount="indefinite"/></text><animateMotion dur="3.0s" begin="-1.5s" repeatCount="indefinite" path="M128.0,228.5 C189.0,228.5 189.0,106.0 250.0,106.0" keyPoints="0;1;1" keyTimes="0;0.83;1" calcMode="linear"/></g>
+<line x1="0" y1="288" x2="900" y2="288" stroke="#3a070e"/>
+<g clip-path="url(#logclip)"><g class="ticker">
+<text x="16.0" y="310.0" class="d" textLength="57.6">01:17:00</text>
+<text x="88.0" y="310.0" class="m" textLength="36.0">ALLOW</text>
+<text x="138.4" y="310.0" class="p" textLength="410.4">10.0.0.12   -&gt; :443  TLS   GET /api/alerts      200  14ms</text>
+<text x="16.0" y="325.0" class="d" textLength="57.6">01:17:07</text>
+<text x="88.0" y="325.0" class="r" textLength="36.0">DROP </text>
+<text x="138.4" y="325.0" class="r" textLength="410.4">185.220.x.x -&gt; :22   SYN   port scan            [rule 07]</text>
+<text x="16.0" y="340.0" class="d" textLength="57.6">01:17:14</text>
+<text x="88.0" y="340.0" class="m" textLength="36.0">QUERY</text>
+<text x="138.4" y="340.0" class="p" textLength="417.6">api -&gt; postgres     SELECT * FROM alerts      12 rows  3ms</text>
+<text x="16.0" y="355.0" class="d" textLength="57.6">01:17:21</text>
+<text x="88.0" y="355.0" class="m" textLength="36.0">CACHE</text>
+<text x="138.4" y="355.0" class="p" textLength="360.0">api -&gt; redis        GET alerts:latest          HIT</text>
+<text x="16.0" y="370.0" class="d" textLength="57.6">01:17:28</text>
+<text x="88.0" y="370.0" class="r" textLength="36.0">DROP </text>
+<text x="138.4" y="370.0" class="r" textLength="367.2">185.220.x.x -&gt; :53   UDP   TXT 9fa3e1..  dns tunnel</text>
+<text x="16.0" y="385.0" class="d" textLength="57.6">01:17:35</text>
+<text x="88.0" y="385.0" class="m" textLength="36.0">CPU  </text>
+<text x="138.4" y="385.0" class="p" textLength="324.0">load 0.42  0.38  0.35   core0 71%   temp 61°C</text>
+<text x="16.0" y="400.0" class="d" textLength="57.6">01:18:42</text>
+<text x="88.0" y="400.0" class="r" textLength="36.0">ALERT</text>
+<text x="138.4" y="400.0" class="r" textLength="338.4">beaconing 185.220.x.x every 30s  -&gt; quarantined</text>
+<text x="16.0" y="415.0" class="d" textLength="57.6">01:18:49</text>
+<text x="88.0" y="415.0" class="m" textLength="36.0">ALLOW</text>
+<text x="138.4" y="415.0" class="p" textLength="345.6">10.0.0.31   -&gt; :443  WSS   live feed → dashboard</text>
+<text x="16.0" y="430.0" class="d" textLength="57.6">01:18:56</text>
+<text x="88.0" y="430.0" class="m" textLength="36.0">ALLOW</text>
+<text x="138.4" y="430.0" class="p" textLength="410.4">10.0.0.12   -&gt; :443  TLS   GET /api/alerts      200  14ms</text>
+<text x="16.0" y="445.0" class="d" textLength="57.6">01:18:03</text>
+<text x="88.0" y="445.0" class="r" textLength="36.0">DROP </text>
+<text x="138.4" y="445.0" class="r" textLength="410.4">185.220.x.x -&gt; :22   SYN   port scan            [rule 07]</text>
+<text x="16.0" y="460.0" class="d" textLength="57.6">01:18:10</text>
+<text x="88.0" y="460.0" class="m" textLength="36.0">QUERY</text>
+<text x="138.4" y="460.0" class="p" textLength="417.6">api -&gt; postgres     SELECT * FROM alerts      12 rows  3ms</text>
+<text x="16.0" y="475.0" class="d" textLength="57.6">01:18:17</text>
+<text x="88.0" y="475.0" class="m" textLength="36.0">CACHE</text>
+<text x="138.4" y="475.0" class="p" textLength="360.0">api -&gt; redis        GET alerts:latest          HIT</text>
+<text x="16.0" y="490.0" class="d" textLength="57.6">01:19:24</text>
+<text x="88.0" y="490.0" class="r" textLength="36.0">DROP </text>
+<text x="138.4" y="490.0" class="r" textLength="367.2">185.220.x.x -&gt; :53   UDP   TXT 9fa3e1..  dns tunnel</text>
+<text x="16.0" y="505.0" class="d" textLength="57.6">01:19:31</text>
+<text x="88.0" y="505.0" class="m" textLength="36.0">CPU  </text>
+<text x="138.4" y="505.0" class="p" textLength="324.0">load 0.42  0.38  0.35   core0 71%   temp 61°C</text>
+<text x="16.0" y="520.0" class="d" textLength="57.6">01:19:38</text>
+<text x="88.0" y="520.0" class="r" textLength="36.0">ALERT</text>
+<text x="138.4" y="520.0" class="r" textLength="338.4">beaconing 185.220.x.x every 30s  -&gt; quarantined</text>
+<text x="16.0" y="535.0" class="d" textLength="57.6">01:19:45</text>
+<text x="88.0" y="535.0" class="m" textLength="36.0">ALLOW</text>
+<text x="138.4" y="535.0" class="p" textLength="345.6">10.0.0.31   -&gt; :443  WSS   live feed → dashboard</text>
+</g></g>
+<text x="16.0" y="395.0" class="p" textLength="223.2">&gt; tail -f /var/log/sentinel.log</text><text x="246.4" y="395" class="r cur">█</text>
+<rect width="100%" height="100%" fill="url(#scan)"/>
+</svg>
