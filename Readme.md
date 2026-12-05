@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="./assets/vault-lock.svg" alt="3D ASCII padlock: brute-force denied, key accepted" width="100%"/>
-
-</div>
-
 # QQ, I'm Davyd
 
 ### Junior Software Developer · Python Backend · React Frontend · Network Security
