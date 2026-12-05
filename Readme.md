@@ -35,7 +35,7 @@ I like networking, cybersecurity and the technical side of how software works �
 - Backend development and system design
 - Networking and network security
 - Databases
-- Software engineering (Chernihiv Polytechnic National University)
+- Software engineering (University)
 
 I'm looking for a junior developer opportunity — remote or with relocation — where I can keep learning and work on real projects.
 
