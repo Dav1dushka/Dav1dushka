@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/crimson-lock.svg" alt="3D ASCII padlock: brute-force denied, key accepted" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=E3173B&center=true&vCenter=true&width=640&lines=%3E+ssh+root%40vault.dav1dushka;%5BAUTH%5D+brute-force+detected+%C2%B7+blocked;%5BKEY%5D+ed25519+accepted+%C2%B7+access+granted;%5BSTATUS%5D+open+to+junior+developer+roles" alt="terminal"/>
+<img src="./assets/vault-lock.svg" alt="3D ASCII padlock: brute-force denied, key accepted" width="100%"/>
 
 </div>
 
