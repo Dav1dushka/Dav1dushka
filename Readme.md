@@ -50,8 +50,3 @@ I'm looking for a junior developer opportunity — remote or with relocation —
 ### Links
 
 [Website](https://dav1dushka.github.io) · [LinkedIn](https://www.linkedin.com/in/davydvelychko/) · [Email](mailto:davyd.velychko.tech@gmail.com)
-
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Dav1dushka/Dav1dushka/output/github-snake-dark.svg" alt="snake eating my contributions" width="100%"/>
-</div>
