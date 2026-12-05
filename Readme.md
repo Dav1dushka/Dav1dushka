@@ -18,6 +18,10 @@ I like networking, cybersecurity and the technical side of how software works �
 
 🌐 **[dav1dushka.github.io](https://dav1dushka.github.io)** — site, live demos and [CV (pdf)](https://dav1dushka.github.io/Davyd_Velychko_CV.pdf)
 
+<div align="center">
+<img src="./assets/stack-trace.svg" alt="cyber · full-stack · hardware: packets through firewall, app, database and CPU" width="100%"/>
+</div>
+
 ### Projects
 
 | Project | What it does | Stack |
