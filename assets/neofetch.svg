@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 362" width="880" height="362">
+<style>
+text{font-family:"JetBrains Mono","Fira Code",Consolas,"DejaVu Sans Mono",Menlo,monospace;font-size:14px;white-space:pre}
+.in{opacity:0;animation:in .25s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.blink{animation:in .2s forwards,blink 1s steps(1) infinite}
+@keyframes blink{50%{fill-opacity:0}}
+.cur{animation:blink .8s steps(1) infinite}
+@keyframes shine{0%{transform:translateX(-60px)}60%,100%{transform:translateX(260px)}}
+</style>
+<defs>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#eef7d8" stop-opacity="0"/><stop offset=".5" stop-color="#eef7d8" stop-opacity=".9"/><stop offset="1" stop-color="#eef7d8" stop-opacity="0"/></linearGradient>
+<mask id="logomask"><text x="28" y="98" fill="#fff" style="font-size:13px" textLength="124.8">      .:=+**+=:.</text><text x="28" y="113" fill="#fff" style="font-size:13px" textLength="140.4">    .*#%%%%%%%%#*.</text><text x="28" y="128" fill="#fff" style="font-size:13px" textLength="148.2">   :%%%*:.  .:*%%%:</text><text x="28" y="143" fill="#fff" style="font-size:13px" textLength="148.2">   #%%=        =%%#</text><text x="28" y="158" fill="#fff" style="font-size:13px" textLength="148.2">   #%%=        =%%#</text><text x="28" y="173" fill="#fff" style="font-size:13px" textLength="163.8"> .=#%%*========*%%#=.</text><text x="28" y="188" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%%%%%%%%%%%%+</text><text x="28" y="203" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%#==#%%%%%%%+</text><text x="28" y="218" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%*  *%%%%%%%+</text><text x="28" y="233" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%%::%%%%%%%%+</text><text x="28" y="248" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%%::%%%%%%%%+</text><text x="28" y="263" fill="#fff" style="font-size:13px" textLength="163.8"> +%%%%%%%%%%%%%%%%%%+</text><text x="28" y="278" fill="#fff" style="font-size:13px" textLength="156.0">  ':==============:'</text></mask>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="361" rx="10" fill="#040602" stroke="#1c2a0a"/>
+<path d="M0.5,32 L879.5,32" stroke="#1c2a0a"/>
+<rect x="0.5" y="0.5" width="879" height="31.5" rx="10" fill="#0b1105"/>
+<rect x="0.5" y="20" width="879" height="12" fill="#0b1105"/>
+<circle cx="20" cy="16" r="5.5" fill="#3d5a10"/>
+<circle cx="38" cy="16" r="5.5" fill="#3d5a10"/>
+<circle cx="56" cy="16" r="5.5" fill="#3d5a10"/>
+<text x="440.0" y="21" text-anchor="middle" fill="#6a9a12" style="font-size:12px">davyd@dav1dushka: ~</text>
+<text x="24" y="60" textLength="168.0"><tspan fill="#9bd00f">davyd@dav1dushka</tspan><tspan fill="#3d5a10">:~$ </tspan></text>
+<clipPath id="typeclip"><rect x="192.0" y="44" width="0" height="22"><animate attributeName="width" from="0" to="67.2" begin="0.4s" dur="0.72s" calcMode="discrete" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2" fill="freeze"/></rect></clipPath>
+<text x="192.0" y="60" fill="#eef7d8" clip-path="url(#typeclip)" textLength="67.2">neofetch</text>
+<rect class="cur" x="192.0" y="47" width="8" height="16" fill="#9bd00f" opacity=".9"><animate attributeName="x" values="192.0;200.4;208.8;217.2;225.6;234.0;242.4;250.8;259.2" begin="0.4s" dur="0.72s" calcMode="discrete" fill="freeze"/><set attributeName="visibility" to="hidden" begin="1.37s"/></rect>
+<text class="in" x="28" y="98" fill="#9bd00f" style="font-size:13px;animation-delay:1.47s" textLength="124.8">      .:=+**+=:.</text>
+<text class="in" x="28" y="113" fill="#9bd00f" style="font-size:13px;animation-delay:1.52s" textLength="140.4">    .*#%%%%%%%%#*.</text>
+<text class="in" x="28" y="128" fill="#9bd00f" style="font-size:13px;animation-delay:1.57s" textLength="148.2">   :%%%*:.  .:*%%%:</text>
+<text class="in" x="28" y="143" fill="#9bd00f" style="font-size:13px;animation-delay:1.62s" textLength="148.2">   #%%=        =%%#</text>
+<text class="in" x="28" y="158" fill="#9bd00f" style="font-size:13px;animation-delay:1.67s" textLength="148.2">   #%%=        =%%#</text>
+<text class="in" x="28" y="173" fill="#9bd00f" style="font-size:13px;animation-delay:1.72s" textLength="163.8"> .=#%%*========*%%#=.</text>
+<text class="in" x="28" y="188" fill="#9bd00f" style="font-size:13px;animation-delay:1.77s" textLength="163.8"> +%%%%%%%%%%%%%%%%%%+</text>
+<text class="in" x="28" y="203" fill="#9bd00f" style="font-size:13px;animation-delay:1.82s" textLength="163.8"> +%%%%%%%#==#%%%%%%%+</text>
+<text class="in" x="28" y="218" fill="#9bd00f" style="font-size:13px;animation-delay:1.87s" textLength="163.8"> +%%%%%%%*  *%%%%%%%+</text>
+<text class="in" x="28" y="233" fill="#9bd00f" style="font-size:13px;animation-delay:1.92s" textLength="163.8"> +%%%%%%%%::%%%%%%%%+</text>
+<text class="in" x="28" y="248" fill="#9bd00f" style="font-size:13px;animation-delay:1.97s" textLength="163.8"> +%%%%%%%%::%%%%%%%%+</text>
+<text class="in" x="28" y="263" fill="#9bd00f" style="font-size:13px;animation-delay:2.02s" textLength="163.8"> +%%%%%%%%%%%%%%%%%%+</text>
+<text class="in" x="28" y="278" fill="#9bd00f" style="font-size:13px;animation-delay:2.07s" textLength="156.0">  ':==============:'</text>
+<g mask="url(#logomask)"><rect x="20" y="78" width="40" height="215" fill="url(#shine)" style="animation:shine 4s ease-in-out 2.67s infinite"/></g>
+<text class="in" x="250" y="98" style="animation-delay:1.62s" textLength="134.4"><tspan fill="#9bd00f" font-weight="700">davyd</tspan><tspan fill="#3d5a10">@</tspan><tspan fill="#9bd00f">dav1dushka</tspan></text>
+<text class="in" x="250" y="119" style="animation-delay:1.73s" textLength="285.6"><tspan fill="#3d5a10">──────────────────────────────────</tspan></text>
+<text class="in" x="250" y="140" style="animation-delay:1.84s" textLength="294.0"><tspan fill="#9bd00f" font-weight="700">Role      </tspan><tspan fill="#eef7d8">Junior Software Developer</tspan></text>
+<text class="in" x="250" y="161" style="animation-delay:1.95s" textLength="361.2"><tspan fill="#9bd00f" font-weight="700">Focus     </tspan><tspan fill="#eef7d8">Python backend · Network security</tspan></text>
+<text class="in" x="250" y="182" style="animation-delay:2.06s" textLength="403.2"><tspan fill="#9bd00f" font-weight="700">Backend   </tspan><tspan fill="#eef7d8">FastAPI · asyncio · PostgreSQL · Redis</tspan></text>
+<text class="in" x="250" y="203" style="animation-delay:2.17s" textLength="294.0"><tspan fill="#9bd00f" font-weight="700">Frontend  </tspan><tspan fill="#eef7d8">React · TypeScript · Vite</tspan></text>
+<text class="in" x="250" y="224" style="animation-delay:2.28s" textLength="378.0"><tspan fill="#9bd00f" font-weight="700">NetSec    </tspan><tspan fill="#eef7d8">packets · TCP/IP · DNS · TLS · logs</tspan></text>
+<text class="in" x="250" y="245" style="animation-delay:2.39s" textLength="428.4"><tspan fill="#9bd00f" font-weight="700">Tooling   </tspan><tspan fill="#eef7d8">Linux · Docker Compose · Actions · pytest</tspan></text>
+<text class="in" x="250" y="266" style="animation-delay:2.50s" textLength="394.8"><tspan fill="#9bd00f" font-weight="700">Study     </tspan><tspan fill="#eef7d8">Software Eng. @ Chernihiv Polytechnic</tspan></text>
+<text class="in" x="250" y="287" style="animation-delay:2.61s" textLength="453.6"><tspan fill="#9bd00f" font-weight="700">Status    </tspan><tspan fill="#9bd00f">● open to junior roles</tspan><tspan fill="#c4e27a"> · remote / relocation</tspan></text>
+<rect class="in" x="250" y="304" width="28" height="13" fill="#040602" stroke="#3d5a10" style="animation-delay:2.82s"/>
+<rect class="in" x="280" y="304" width="28" height="13" fill="#22320a" stroke="none" style="animation-delay:2.86s"/>
+<rect class="in" x="310" y="304" width="28" height="13" fill="#3d5a10" stroke="none" style="animation-delay:2.90s"/>
+<rect class="in" x="340" y="304" width="28" height="13" fill="#6a9a12" stroke="none" style="animation-delay:2.94s"/>
+<rect class="in" x="370" y="304" width="28" height="13" fill="#9bd00f" stroke="none" style="animation-delay:2.98s"/>
+<rect class="in" x="400" y="304" width="28" height="13" fill="#c4e27a" stroke="none" style="animation-delay:3.02s"/>
+<rect class="in" x="430" y="304" width="28" height="13" fill="#eef7d8" stroke="none" style="animation-delay:3.06s"/>
+<rect class="in" x="460" y="304" width="28" height="13" fill="#5fb3ff" stroke="none" style="animation-delay:3.10s"/>
+<text class="in" x="24" y="340" style="animation-delay:3.32s" textLength="168.0"><tspan fill="#9bd00f">davyd@dav1dushka</tspan><tspan fill="#3d5a10">:~$ </tspan></text>
+<rect class="in blink" x="192.0" y="327" width="8" height="16" fill="#9bd00f" style="animation-delay:3.32s,3.32s"/>
+</svg>
