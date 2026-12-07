@@ -1,10 +1,10 @@
 # QQ, I'm Davyd
 
-### Junior Software Developer · Python Backend · React Frontend · Network Security
+### Python Developer · Telegram Bots · Automation · FastAPI & React · Network Security
 
-I'm learning software development and currently focusing on backend development.
+I build Telegram bots, automation scripts and web backends in Python. Since 2020 I've been doing this for clients directly — bots and scripts for small businesses (for example, a bot that schedules and tracks plant watering at a warehouse) and a website for a client.
 
-I have the most practice with frontend development, and now I'm spending more time with Python, databases, APIs and Linux.
+I started with frontend (React, TypeScript), and now I spend most of my time with Python, databases, APIs and Linux.
 
 I like networking, cybersecurity and the technical side of how software works — packets, protocols, logs, the places where things break and where attacks hide.
 
@@ -14,10 +14,18 @@ I like networking, cybersecurity and the technical side of how software works �
 <img src="./assets/stack-trace.svg" alt="cyber · full-stack · hardware: packets through firewall, app, database and CPU" width="100%"/>
 </div>
 
+### What I can build for you
+
+- **Telegram bots** (aiogram): reminders, notifications, orders, admin panels, several languages
+- **Automation scripts**: reports, scheduled tasks, data processing
+- **REST APIs**: FastAPI, PostgreSQL, Redis, Docker
+- **Frontends**: React / TypeScript apps and responsive websites
+
 ### Projects
 
 | Project | What it does | Stack |
 |---|---|---|
+| [telegram-reminder-bot](https://github.com/Dav1dushka/web/tree/main/projects/telegram-reminder-bot) | Reminder bot: calendar date picker, snooze, repeats, shared reminders, four languages; v2 adds a FastAPI admin API | Python, aiogram, PostgreSQL, Redis, FastAPI |
 | [pcaplens](https://github.com/Dav1dushka/pcaplens) | Finds attacks in pcap/pcapng captures: port scans, ARP spoofing, DNS tunnels, beaconing, clear-text logins · [sample report](https://dav1dushka.github.io/pcaplens/) | Python, own TCP/IP, DNS and TLS parsers |
 | [minidis](https://github.com/Dav1dushka/minidis) | Redis-compatible server: works with redis-cli and redis-py, TTL expiry, append-only persistence | Python, asyncio, RESP |
 | [sentinel](https://github.com/Dav1dushka/sentinel) | Self-hosted security monitoring: log agent → detection rules → alerts dashboard | FastAPI, PostgreSQL, Redis, React, Docker |
@@ -35,9 +43,17 @@ I like networking, cybersecurity and the technical side of how software works �
 - Backend development and system design
 - Networking and network security
 - Databases
-- Software engineering (University)
+- Software engineering — Chernihiv Polytechnic National University
 
-I'm looking for a junior developer opportunity — remote or with relocation — where I can keep learning and work on real projects.
+### Education & courses
+
+- Software Engineering — Chernihiv Polytechnic National University (2026 – present)
+- Diploma in Software Development — Kyiv College of Telecommunications and IT (2022 – 2025)
+- Informatica e Telecomunicazioni — ITIS "Galileo Galilei", Livorno, Italy (2021 – 2025)
+- Cisco Networking Academy — Introduction to Networks · Networking Devices and Initial Configuration
+- Genius.Space — HTML/CSS Specialist · Frontend Developer · Full-Stack Developer
+
+I'm open to **freelance projects** and a **junior developer role** — remote or with relocation. Send me your task and I'll tell you honestly how I'd solve it and how long it takes.
 
 ### Links
 
