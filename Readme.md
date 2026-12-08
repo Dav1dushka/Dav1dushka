@@ -25,6 +25,7 @@ I like networking, cybersecurity and the technical side of how software works �
 
 | Project | What it does | Stack |
 |---|---|---|
+| [comanda](https://github.com/Dav1dushka/comanda) · [live demo](https://dav1dushka.github.io/comanda/#service) | Full-stack ordering system for a pizzeria: guest phone menu with pizza extras, live kitchen display, takeaway, admin stats, table QR codes, three languages | Python, Starlette, React, TypeScript, Server-Sent Events, Docker |
 | [telegram-reminder-bot](https://github.com/Dav1dushka/web/tree/main/projects/telegram-reminder-bot) | Reminder bot: calendar date picker, snooze, repeats, shared reminders, four languages; v2 adds a FastAPI admin API | Python, aiogram, PostgreSQL, Redis, FastAPI |
 | [pcaplens](https://github.com/Dav1dushka/pcaplens) | Finds attacks in pcap/pcapng captures: port scans, ARP spoofing, DNS tunnels, beaconing, clear-text logins · [sample report](https://dav1dushka.github.io/pcaplens/) | Python, own TCP/IP, DNS and TLS parsers |
 | [minidis](https://github.com/Dav1dushka/minidis) | Redis-compatible server: works with redis-cli and redis-py, TTL expiry, append-only persistence | Python, asyncio, RESP |
